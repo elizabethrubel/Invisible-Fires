@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T16:40:35.595Z",
-  "overall": "disrupted",
+  "updatedAt": "2026-12-03T18:41:49.360Z",
+  "overall": "quiet",
   "providers": [
     {
       "id": "gcp",
@@ -29,23 +29,11 @@
     {
       "id": "github",
       "name": "GitHub",
-      "status": "disrupted",
+      "status": "operational",
       "statusUrl": "https://www.githubstatus.com/"
     }
   ],
-  "activeIncidents": [
-    {
-      "id": "github-121bhnw0ptrb",
-      "provider": "GitHub",
-      "startedAt": "2026-12-02T16:26:01.677Z",
-      "officialUrl": "https://stspg.io/1vhl5mtky7g3",
-      "layer": "hub",
-      "stage": 1,
-      "headline": "GitHub is working through a live disruption.",
-      "plainSummary": "GitHub is experiencing a service disruption affecting some apps and websites that run on its infrastructure.",
-      "officialTitle": "Incident with Webhooks and Actions"
-    }
-  ],
+  "activeIncidents": [],
   "recentIncidents": [
     {
       "id": "ms365-nov-2026",
